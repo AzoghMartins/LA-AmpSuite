@@ -50,7 +50,7 @@ model against a direct circuit solve.
 | **Recto Modern** | Mesa/Boogie Dual Rectifier (modern red) | Modern metal: saturated lows, scooped mids, fizz, tube-rectifier sag. |
 | **Mark C+ Lead** | Mesa/Boogie Mark IIC+ lead | The tone stack sits *before* the lead cascade (treble drives the gain). Use the GEQ in a V. |
 | **Vox AC30** | Vox AC30 Top Boost | British class: chimes and jangles clean, sings at the edge of breakup. Glassy top, no scoop. |
-| **Hiwatt 103** | Hiwatt DR103 (solid state) | Wall of clean: firm punchy lows, huge headroom. Push the master for rock crunch. |
+| **Hiwatt 103** | Hiwatt DR103 | Wall of clean: firm punchy lows, huge headroom. Push the master for rock crunch. |
 | **Orange AD30** | Orange AD30 HT | Thick, gritty British rock: fat woody mids, snarling top, spongy tube power. |
 | **Bassman** | Fender Bassman AB165 (blackface) | Growling blackface: creamy vocal crunch, glassy cleans, saggy 5U4 bottom. |
 | **SLO 100** | Soldano SLO-100 lead channel | Smooth, creamy high-gain lead: singing sustain, vocal mids, no fizz. |
@@ -179,8 +179,8 @@ cp -R build/LAAmpSuite_artefacts/Release/AU/LA-AmpSuite.component ~/Library/Audi
 
 ### Downloads
 
-GitHub Actions builds every push on Linux, Windows and macOS and uploads ready-to-install archives as
-artifacts. Tagged releases carry all three:
+Release archives (Linux and macOS are built by GitHub Actions for each `v*` tag; the Windows build is
+cross-compiled with clang-cl). Tagged releases carry all three:
 
 - `LA-AmpSuite-linux-x86_64.tar.gz`: VST3, LV2 and Standalone. Copy them into `~/.vst3` and `~/.lv2`.
 - `LA-AmpSuite-windows-x64.zip`: VST3. Extract it into `C:\Program Files\Common Files\VST3`.

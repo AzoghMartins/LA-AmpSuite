@@ -350,9 +350,9 @@ void ParameterCache::read (EngineParams& p) const noexcept
 const std::vector<FactoryPreset>& getFactoryPresets()
 {
     using namespace ParamID;
-    const float plexi = 0, b800 = 1, a51 = 2, recto = 3, mark = 4,
-                ac30 = 5, hiwatt = 6, orange = 7, bassman = 8, slo = 9,
-                svt = 10, b15 = 11, b400 = 12;
+    const float plexi = 0, b800 = 1, a51 = 2, recto = 3, mark = 4, svt = 5, b15 = 6, b400 = 7,
+                // added in v1.0, appended so saved sessions keep their amp
+                ac30 = 8, hiwatt = 9, orange = 10, bassman = 11, slo = 12;
     const float v30 = 0, gb = 1, t75 = 2, open212 = 3, c810 = 4, c115 = 5, c410 = 6;
     const float m57 = 0, m421 = 1, m121 = 2, m87 = 3, m7b = 4;
     const float screamer = 0, dist = 1, fuzz = 2, bassDrive = 3;
