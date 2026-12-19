@@ -27,6 +27,11 @@ enum class AmpModel
     american51, // Peavey 5150 / 6505 lead channel
     recto,      // Mesa/Boogie Dual Rectifier, modern red channel
     markLead,   // Mesa/Boogie Mark IIC+ lead
+    ac30,       // Vox AC30 Top Boost
+    hiwatt,     // Hiwatt DR103
+    orange,     // Orange AD30 HT
+    bassman,    // Fender Bassman AB165 (blackface)
+    slo,        // Soldano SLO-100 lead channel
     svt,        // Ampeg SVT Classic (bass)
     flipTop,    // Ampeg B-15 Portaflex (bass)
     bass400,    // Mesa/Boogie Bass 400+ (bass)

@@ -350,7 +350,9 @@ void ParameterCache::read (EngineParams& p) const noexcept
 const std::vector<FactoryPreset>& getFactoryPresets()
 {
     using namespace ParamID;
-    const float plexi = 0, b800 = 1, a51 = 2, recto = 3, mark = 4, svt = 5, b15 = 6, b400 = 7;
+    const float plexi = 0, b800 = 1, a51 = 2, recto = 3, mark = 4,
+                ac30 = 5, hiwatt = 6, orange = 7, bassman = 8, slo = 9,
+                svt = 10, b15 = 11, b400 = 12;
     const float v30 = 0, gb = 1, t75 = 2, open212 = 3, c810 = 4, c115 = 5, c410 = 6;
     const float m57 = 0, m421 = 1, m121 = 2, m87 = 3, m7b = 4;
     const float screamer = 0, dist = 1, fuzz = 2, bassDrive = 3;
@@ -407,6 +409,34 @@ const std::vector<FactoryPreset>& getFactoryPresets()
             { drvOn, 1 }, { drvType, fuzz }, { drvDrive, 7.0f }, { drvTone, 4.0f }, { drvLevel, 0.0f }, { cabModel, gb },
             { micAType, m121 }, { micAPos, 45 }, { micADist, 6 }, { micBOn, 1 }, { micBType, m57 }, { micBPos, 20 }, { micMix, 40 },
             { revOn, 1 }, { revType, 3 }, { revMix, 14 } } },
+        { "AC30 Jangle", "Guitar",
+          { { ampModel, ac30 }, { ampGain, 4.5f }, { ampBass, 5.0f }, { ampMid, 5.5f }, { ampTreble, 6.5f }, { ampBright, 1 },
+            { ampMaster, 6.5f }, { cabModel, open212 }, { micAType, m121 }, { micAPos, 30 }, { micADist, 4 },
+            { revOn, 1 }, { revType, 0 }, { revMix, 15 } } },
+        { "AC30 Crunch", "Guitar",
+          { { ampModel, ac30 }, { ampGain, 6.5f }, { ampMid, 6.0f }, { ampTreble, 6.0f }, { ampBright, 1 }, { ampMaster, 5.5f },
+            { drvOn, 1 }, { drvType, dist }, { drvDrive, 2.5f }, { drvTone, 5.0f }, { cabModel, gb }, { micAType, m57 },
+            { micAPos, 25 }, { micADist, 3 }, { dlyOn, 1 }, { dlyTime, 380 }, { dlyMix, 18 } } },
+        { "Hiwatt Wall", "Guitar",
+          { { ampModel, hiwatt }, { ampGain, 3.0f }, { ampBass, 5.5f }, { ampTreble, 6.0f }, { ampBright, 1 }, { ampMaster, 7.0f },
+            { cabModel, gb }, { micAType, m421 }, { micAPos, 30 }, { micADist, 4 }, { revOn, 1 }, { revType, 1 }, { revMix, 12 } } },
+        { "Hiwatt Push", "Guitar",
+          { { ampModel, hiwatt }, { ampGain, 5.5f }, { ampBass, 6.0f }, { ampMid, 6.0f }, { ampTreble, 5.5f }, { ampMaster, 8.0f },
+            { cabModel, t75 }, { micAType, m57 }, { micAPos, 22 }, { micADist, 2 }, { micBOn, 1 }, { micBType, m121 },
+            { micBPos, 55 }, { micBDist, 8 }, { micMix, 30 } } },
+        { "Orange Punk", "Guitar",
+          { { ampModel, orange }, { ampGain, 7.0f }, { ampBass, 5.5f }, { ampMid, 7.0f }, { ampTreble, 6.0f }, { ampPresence, 6.0f },
+            { ampMaster, 6.0f }, { cabModel, t75 }, { micAType, m57 }, { micAPos, 20 }, { micADist, 2 }, { gateOn, 1 },
+            { gateThreshold, -58 }, { dblOn, 1 }, { dblAmount, 60 } } },
+        { "Bassman Growl", "Guitar",
+          { { ampModel, bassman }, { ampGain, 6.0f }, { ampBass, 5.5f }, { ampMid, 6.5f }, { ampTreble, 5.5f }, { ampBright, 1 },
+            { ampMaster, 6.5f }, { cabModel, open212 }, { micAType, m421 }, { micAPos, 28 }, { micADist, 3 },
+            { revOn, 1 }, { revType, 0 }, { revMix, 14 } } },
+        { "SLO Singing Lead", "Guitar",
+          { { ampModel, slo }, { ampGain, 7.0f }, { ampBass, 4.5f }, { ampMid, 6.5f }, { ampTreble, 5.5f }, { ampPresence, 5.5f },
+            { ampMaster, 5.0f }, { cabModel, gb }, { micAType, m57 }, { micAPos, 28 }, { micADist, 2 },
+            { dlyOn, 1 }, { dlyMode, 2 }, { dlyTime, 440 }, { dlyMix, 20 }, { revOn, 1 }, { revType, 2 }, { revDecay, 2.2f },
+            { revMix, 15 } } },
         { "Bass: SVT Rock", "Bass",
           { { ampModel, svt }, { ampGain, 5.0f }, { ampBass, 6.0f }, { ampMid, 6.0f }, { ampMidFreq, 2 }, { ampTreble, 5.5f },
             { cabModel, c810 }, { micAType, m421 }, { micAPos, 30 }, { micADist, 3 }, { micBOn, 1 }, { micBType, m87 }, { micBPos, 50 },

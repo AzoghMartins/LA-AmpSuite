@@ -49,6 +49,11 @@ model against a direct circuit solve.
 | **American 51** | Peavey 5150 / 6505 lead channel | Thrash/metal rhythm: four tight stages, post-preamp stack, strong presence/resonance. |
 | **Recto Modern** | Mesa/Boogie Dual Rectifier (modern red) | Modern metal: saturated lows, scooped mids, fizz, tube-rectifier sag. |
 | **Mark C+ Lead** | Mesa/Boogie Mark IIC+ lead | The tone stack sits *before* the lead cascade (treble drives the gain). Use the GEQ in a V. |
+| **Vox AC30** | Vox AC30 Top Boost | British class: chimes and jangles clean, sings at the edge of breakup. Glassy top, no scoop. |
+| **Hiwatt 103** | Hiwatt DR103 (solid state) | Wall of clean: firm punchy lows, huge headroom. Push the master for rock crunch. |
+| **Orange AD30** | Orange AD30 HT | Thick, gritty British rock: fat woody mids, snarling top, spongy tube power. |
+| **Bassman** | Fender Bassman AB165 (blackface) | Growling blackface: creamy vocal crunch, glassy cleans, saggy 5U4 bottom. |
+| **SLO 100** | Soldano SLO-100 lead channel | Smooth, creamy high-gain lead: singing sustain, vocal mids, no fizz. |
 | **SVT Classic** | Ampeg SVT Classic (bass) | Active stack: bass, mid with the 5-position selector (220 Hz – 3 kHz), treble, **Ultra Lo** (+3 dB at 40 Hz, −12 dB at 500 Hz) and **Ultra Hi** (+9 dB at 8 kHz). Big headroom, grind when pushed. |
 | **Flip-Top B15** | Ampeg B-15 Portaflex (bass) | Warm, round, vintage; soft tube-rectifier compression. |
 | **Bass 400** | Mesa/Boogie Bass 400+ (bass) | Aggressive tube bass with mid punch and grind. |

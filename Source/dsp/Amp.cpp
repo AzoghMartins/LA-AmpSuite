@@ -76,6 +76,54 @@ const std::array<AmpModelSpec, (size_t) AmpModel::numModels>& specs()
           tmb (250e3, 250e3, 10e3, 100e3, 750e-12, 100e-9, 47e-9), 0.0f, 0.35f,
           1.1f, 0.05f, 4000.0f, 7.0f, 100.0f, 5.0f, 0.2f, 45.0f, 10000.0f, 0.9f, 2.4f, "4x 6L6 (Simul-Class)" },
 
+        // ---- AC30 Top Boost: two EL84-driven triodes, glassy top end, chime to edge-of-breakup.
+        { "Vox AC30", "AC30", "Vox AC30 Top Boost",
+          "British class: chimes and jangles when clean, sings at the edge of breakup. No mids scoop, all sparkle.",
+          false, 2,
+          { st (5.5f, 20.0f, 120.0f, -3.0f, 14000.0f, 0.0f), st (7.0f, 25.0f, 0.0f, 0.0f, 14000.0f, -0.35f), {}, {} },
+          1, -26.0f, 5.5f, 3200.0f, 9.0f, 1, ToneStackType::tmb,
+          tmb (250e3, 1e6, 47e3, 33e3, 220e-12, 22e-9, 22e-9), 0.0f, 0.3f,
+          2.6f, 0.08f, 5000.0f, 4.5f, 90.0f, 6.0f, 0.3f, 40.0f, 10500.0f, -3.0f },
+
+        // ---- Hiwatt DR103: solid-state rectified wall of clean, firm bottom, huge headroom.
+        { "Hiwatt 103", "HIWATT", "Hiwatt DR103 (100 W, solid state)",
+          "A wall of clean: firm punchy lows, glassy top, endless headroom. Push the master for rock crunch.",
+          false, 2,
+          { st (3.5f, 15.0f, 100.0f, -4.0f, 15000.0f, 0.0f), st (5.0f, 20.0f, 0.0f, 0.0f, 12000.0f, -0.1f), {}, {} },
+          1, -24.0f, 3.0f, 2500.0f, 5.0f, 1, ToneStackType::tmb,
+          tmb (250e3, 1e6, 25e3, 33e3, 470e-12, 22e-9, 22e-9), 0.0f, 0.4f,
+          1.5f, 0.05f, 4500.0f, 3.0f, 85.0f, 7.0f, 0.08f, 22.0f, 9500.0f, 0.4f },
+
+        // ---- Orange AD30: fat woody mids, snarling top, spongy tube power section.
+        { "Orange AD30", "ORANGE", "Orange AD30 HT",
+          "Thick, gritty British rock: fat mids, snarling top, spongy power. Punk and stoner in one box.",
+          false, 3,
+          { st (4.0f, 20.0f, 110.0f, -4.0f, 13000.0f, 0.0f), st (6.5f, 25.0f, 0.0f, 0.0f, 10000.0f, -0.1f),
+            st (4.0f, 30.0f, 0.0f, 0.0f, 8000.0f, -0.4f), {} },
+          1, -30.0f, 5.0f, 2000.0f, 5.0f, 2, ToneStackType::tmb,
+          tmb (250e3, 1e6, 22e3, 39e3, 470e-12, 47e-9, 22e-9), 0.0f, 0.45f,
+          1.9f, 0.07f, 4200.0f, 4.5f, 80.0f, 8.0f, 0.38f, 35.0f, 8800.0f, -3.8f },
+
+        // ---- Bassman AB165: blackface growl, saggy 5U4 bottom, creamy vocal crunch.
+        { "Bassman", "BASSMAN", "Fender Bassman AB165 (blackface)",
+          "Growling blackface: creamy, vocal crunch with glassy cleans and a saggy bottom. Great on bass too.",
+          false, 3,
+          { st (3.0f, 20.0f, 130.0f, -4.0f, 14000.0f, 0.0f), st (6.0f, 25.0f, 90.0f, -5.0f, 10000.0f, -0.1f),
+            st (4.5f, 30.0f, 0.0f, 0.0f, 8500.0f, -0.35f), {} },
+          1, -28.0f, 4.5f, 2200.0f, 7.0f, 2, ToneStackType::tmb,
+          tmb (250e3, 1e6, 25e3, 33e3, 330e-12, 47e-9, 22e-9), 0.5f, 0.4f,
+          1.6f, 0.06f, 5500.0f, 3.0f, 75.0f, 7.0f, 0.42f, 28.0f, 8200.0f, -2.2f },
+
+        // ---- SLO-100 lead: cascaded high gain with a creamy follower, smooth singing sustain.
+        { "SLO 100", "SLO", "Soldano SLO-100 (lead channel)",
+          "Smooth, creamy high-gain lead: singing sustain, vocal mids, no fizz. The polite way to shred.",
+          false, 4,
+          { st (3.0f, 25.0f, 150.0f, -3.0f, 13000.0f, 0.0f), st (7.0f, 60.0f, 0.0f, 0.0f, 10000.0f, -0.1f),
+            st (7.0f, 80.0f, 0.0f, 0.0f, 8000.0f, -0.3f), st (5.5f, 70.0f, 0.0f, 0.0f, 7000.0f, -0.5f) },
+          1, -36.0f, 2.5f, 3000.0f, 3.5f, 3, ToneStackType::tmb,
+          tmb (250e3, 1e6, 25e3, 47e3, 330e-12, 47e-9, 22e-9), 0.0f, 0.6f,
+          0.95f, 0.05f, 4800.0f, 5.5f, 85.0f, 8.0f, 0.18f, 42.0f, 10000.0f, -3.3f },
+
         // ---- SVT Classic: active stack with 5-position mid and ultra lo/hi, huge 6550 headroom.
         { "SVT Classic", "SVT", "Ampeg SVT Classic (bass)",
           "The rock bass amp. Clean and round at low gain, growling tube grind as the gain goes up. Pair with the 8x10.",

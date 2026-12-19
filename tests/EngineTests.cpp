@@ -269,6 +269,32 @@ static void testAmps()
     check (thdAt (AmpModel::recto) > thdAt (AmpModel::plexi) && thdAt (AmpModel::american51) > thdAt (AmpModel::plexi),
            "Recto and 51 have more preamp gain than the Plexi");
 
+    // Hiwatt is the headroom king: least distortion at high gain
+    {
+        auto thdG9 = [&] (AmpModel m)
+        {
+            AmpParams ap;
+            ap.model = m;
+            ap.gain = 9.0f;
+            return thd (runAmp (ap, sine (196.0, 0.6, 0.1f)), (size_t) (0.25 * sr), 196.0);
+        };
+        check (thdG9 (AmpModel::hiwatt) < thdG9 (AmpModel::plexi) && thdG9 (AmpModel::hiwatt) < thdG9 (AmpModel::american51),
+               "Hiwatt has the most headroom");
+    }
+
+    // The AC30 is a chime-and-crunch amp: it stays cleaner than the high-gain voices
+    {
+        auto thdLo = [&] (AmpModel m)
+        {
+            AmpParams ap;
+            ap.model = m;
+            ap.gain = 0.5f;
+            return thd (runAmp (ap, sine (196.0, 0.6, 0.1f)), (size_t) (0.25 * sr), 196.0);
+        };
+        check (thdLo (AmpModel::ac30) < thdLo (AmpModel::american51) && thdLo (AmpModel::ac30) < thdLo (AmpModel::slo),
+               "AC30 stays cleaner than the high-gain amps");
+    }
+
     // Aliasing: a 3.1 kHz tone through a high-gain amp; energy between the harmonics stays low
     {
         AmpParams ap;
